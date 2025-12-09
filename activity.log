@@ -1,0 +1,23 @@
+2025-12-09 12:43:53,209 - INFO - Generated new encryption key.
+2025-12-09 12:44:00,828 - INFO - Encrypted file: test.txt
+2025-12-09 12:44:12,060 - INFO - Decrypted file: test.txt.encrypted
+2025-12-09 12:44:17,883 - INFO - User exited the program.
+2025-12-09 12:58:36,546 - INFO - Generated new encryption key.
+2025-12-09 13:06:14,989 - INFO - User exited the program.
+2025-12-09 13:06:24,857 - INFO - Generated new encryption key.
+2025-12-09 13:06:34,061 - INFO - Hash before encryption (test.txt): 7edd563a21c1fbfbc2a20568b4c112c168da9448960c070ab8fa5a7bbb084f81
+2025-12-09 13:06:34,066 - INFO - Encrypted file: test.txt
+2025-12-09 13:06:49,636 - INFO - Hash after decryption (test.txt): 7edd563a21c1fbfbc2a20568b4c112c168da9448960c070ab8fa5a7bbb084f81
+2025-12-09 13:06:49,638 - INFO - Decrypted file: test.txt.encrypted
+2025-12-09 13:06:56,774 - INFO - User exited the program.
+2025-12-09 13:21:30,969 - INFO - Generated new encryption key.
+2025-12-09 13:21:33,421 - INFO - Generated new encryption key.
+2025-12-09 13:21:48,275 - INFO - Hash before encryption (test.txt): 7edd563a21c1fbfbc2a20568b4c112c168da9448960c070ab8fa5a7bbb084f81
+2025-12-09 13:21:48,280 - INFO - Encrypted file: test.txt
+2025-12-09 13:24:15,778 - INFO - User exited the program.
+2025-12-09 13:24:25,597 - INFO - Generated new encryption key.
+2025-12-09 13:24:36,064 - INFO - Hash before encryption (test.txt): 7edd563a21c1fbfbc2a20568b4c112c168da9448960c070ab8fa5a7bbb084f81
+2025-12-09 13:24:36,069 - INFO - Encrypted file: test.txt
+2025-12-09 13:24:48,968 - INFO - Hash after decryption (test.txt): 7edd563a21c1fbfbc2a20568b4c112c168da9448960c070ab8fa5a7bbb084f81
+2025-12-09 13:24:48,969 - INFO - Decrypted file: test.txt.encrypted
+2025-12-09 13:25:19,588 - INFO - User exited the program.
