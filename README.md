@@ -1,5 +1,5 @@
 # 🔒 File Encryptor Tool
-A professional file encryption and decryption tool written in Python, implementing AES-128 encryption using Fernet (symmetric key), SHA-256 hashing for file integrity verification, logging of all actions for auditing purposes, a professional CLI with color-coded interface, and maintains a hash record file for forensic verification.
+A command-line tool, written in Python, for encrypting and decrypting files. It encrypts with Fernet (AES-128 in CBC mode with an HMAC-SHA256 tag), records a SHA-256 hash of each file so integrity can be checked later, and writes every action to a log.
 ## Features
 - Generate secure encryption keys
 - Encrypt and decrypt files
@@ -10,7 +10,7 @@ A professional file encryption and decryption tool written in Python, implementi
 - User-friendly CLI with clear menus and colored output
 ## Installation
 1. Clone the repository:
-git clone https://github.com/<your-username>/file-encryptor.git
+git clone https://github.com/Shreyas993/file-encryptor.git
 cd file-encryptor
 2. Create and activate a virtual environment (Windows PowerShell):
 python -m venv venv
@@ -38,5 +38,5 @@ Enter filename to encrypt: test.txt
 Original File SHA-256: d2d2d2...
 ✔ File 'test.txt' encrypted successfully!
 ## Author
-Shreyas R — Master’s student in Cybersecurity at RMIT University
+Shreyas Ramkumar – Master of Cyber Security graduate, RMIT University
 GitHub: https://github.com/Shreyas993
